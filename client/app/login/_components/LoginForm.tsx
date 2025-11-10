@@ -92,7 +92,7 @@ export default function LoginForm() {
           </CardTitle>
 
           <CardDescription className="text-gray-300 text-base">
-            Login to access your <strong>n8n AI Agents</strong> and{' '}
+            Login to access your <strong>n8n AI Agents.</strong> and{' '}
             <strong>Glu Agents Project Management</strong> application.
           </CardDescription>
         </CardHeader>
