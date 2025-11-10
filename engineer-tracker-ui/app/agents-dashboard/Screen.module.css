@@ -1,0 +1,1520 @@
+.menuIcon {
+  width: 20px;
+  position: relative;
+  height: 20px;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+.menuTrigger {
+  background-color: black;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding: 14px;
+  cursor: pointer;
+  z-index: 3;
+}
+.glu {
+  position: relative;
+  letter-spacing: 0.16px;
+  line-height: 18px;
+}
+.name {
+  position: relative;
+  letter-spacing: 0.16px;
+  line-height: 18px;
+  font-weight: 600;
+}
+.siteName {
+  align-self: stretch;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 15px 8px;
+  gap: 3px;
+  z-index: 2;
+}
+.performance {
+  position: relative;
+  letter-spacing: 0.16px;
+  line-height: 18px;
+  color: #999;
+}
+.spacer {
+  align-self: stretch;
+  flex: 1;
+  background-color: black;
+  overflow: hidden;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 10px 30px;
+  gap: 30px;
+  z-index: 1;
+  font-size: 12px;
+}
+.uiShellHeaderActions {
+  width: 48px;
+  background-color: black;
+  border-bottom: 1px solid #393939;
+  box-sizing: border-box;
+  height: 48px;
+  display: none;
+}
+.uiShellHeaderActions5 {
+  background-color: black;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding: 14px;
+  opacity: 0;
+}
+.kapilOjhaIcon {
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  top: 0%;
+  right: 0%;
+  bottom: 0%;
+  left: 0%;
+  max-width: 100%;
+  overflow: hidden;
+  max-height: 100%;
+  object-fit: cover;
+}
+.male {
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  top: 0%;
+  right: 0%;
+  bottom: 0%;
+  left: 0%;
+}
+.avatarround02 {
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  top: 0%;
+  right: 0%;
+  bottom: 0%;
+  left: 0%;
+  border-radius: 100px;
+  overflow: hidden;
+}
+.avatar {
+  width: 30px;
+  position: relative;
+  height: 30px;
+}
+.uiShellHeaderActions6 {
+  align-self: stretch;
+  width: 48px;
+  background-color: black;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+}
+.actions {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: flex-end;
+  z-index: 0;
+}
+.uiShellHeader {
+  align-self: stretch;
+  background-color: #161616;
+  border-bottom: 1px solid rgba(61, 61, 61, 0.5);
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+.searchIcon {
+  width: 48px;
+  height: 48px;
+}
+.text {
+  flex: 1;
+  position: relative;
+  letter-spacing: 0.16px;
+  line-height: 18px;
+  display: inline-block;
+  height: 18px;
+}
+.hideTextOverflow {
+  flex: 1;
+  height: 18px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+.searchDefault {
+  align-self: stretch;
+  height: 48px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  color: #6f6f6f;
+}
+.hannahRevops {
+  width: 288px;
+  position: relative;
+  letter-spacing: 0.16px;
+  line-height: 18px;
+  display: inline-block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  height: 18px;
+  flex-shrink: 0;
+}
+.dropdownInput {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding: 0px 16px;
+}
+.runs {
+  position: relative;
+  letter-spacing: 0.32px;
+  line-height: 16px;
+}
+.labelTooltip {
+  flex: 1;
+  height: 16px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-end;
+  padding: 0px 16px;
+  box-sizing: border-box;
+  font-size: 10px;
+  color: #c6c6c6;
+}
+.dropdownInputParent {
+  align-self: stretch;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0px;
+}
+.labelTooltip1 {
+  flex: 1;
+  height: 16px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-end;
+  padding: 0px 16px;
+  box-sizing: border-box;
+  color: #24a148;
+}
+.dropdownInputGroup {
+  align-self: stretch;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0px;
+  font-size: 10px;
+  color: #767676;
+}
+.div {
+  align-self: stretch;
+  border-bottom: 1px solid #1e1e1e;
+  box-sizing: border-box;
+  height: 80px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 8px;
+}
+.labelTooltip3 {
+  flex: 1;
+  height: 16px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-end;
+  padding: 0px 16px;
+  box-sizing: border-box;
+  color: #ff3b30;
+}
+.div3 {
+  align-self: stretch;
+  background-color: #262626;
+  height: 80px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 8px;
+}
+.searchDefaultParent {
+  width: 320px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+.eiq17940 {
+  position: relative;
+  font-size: 13px;
+  letter-spacing: 0.16px;
+  line-height: 18px;
+  font-family: 'IBM Plex Sans';
+  color: #b6b6b6;
+  overflow: hidden;
+  font-weight: 600;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.hannahRevopsParent {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-end;
+  justify-content: flex-start;
+  gap: 10px;
+}
+.iconJamIconsOutlineL {
+  width: 16px;
+  position: relative;
+  height: 16px;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+.labelText {
+  width: 54px;
+  position: relative;
+  letter-spacing: 0.32px;
+  display: flex;
+  align-items: center;
+  height: 11px;
+  flex-shrink: 0;
+  color: white;
+}
+.tag01DefaultBlue01E {
+  border-radius: 99px;
+  border: 1px solid #fff;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  padding: 6px 8px;
+  gap: 3px;
+}
+.labelText1 {
+  position: relative;
+  letter-spacing: 0.32px;
+  display: flex;
+  align-items: flex-end;
+  height: 13px;
+  flex-shrink: 0;
+  color: white;
+}
+.tag01DefaultBlue01E1 {
+  align-self: stretch;
+  border-radius: 99px;
+  border: 1px solid #fff;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  padding: 6px 8px;
+  gap: 5px;
+}
+.tag01DefaultBlue01EParent {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 15px;
+  font-size: 12px;
+  font-family: 'IBM Plex Sans';
+}
+.frameGroup {
+  align-self: stretch;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0px;
+  cursor: pointer;
+}
+.heyThereThis {
+  margin: 0;
+  font-weight: 500;
+}
+.hannahConnectsDirectly {
+  margin: 0;
+}
+.heyThereThisContainer {
+  width: 100%;
+  position: relative;
+  font-size: 13px;
+  letter-spacing: 0.32px;
+  line-height: 16px;
+  color: #999;
+}
+.tileReadOnly01Enabled {
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding: 30px 30px 0px 0px;
+  gap: 20px;
+  font-size: 32px;
+  font-family: Inter;
+}
+.totalExecution {
+  position: relative;
+  letter-spacing: 0.16px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.iconFeathericonsZap {
+  width: 24px;
+  position: relative;
+  height: 24px;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+.totalExecutionParent {
+  align-self: stretch;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0px;
+}
+.div11 {
+  position: relative;
+  font-size: 48px;
+  line-height: 110%;
+  font-weight: 100;
+  font-family: 'JetBrains Mono';
+  color: #fff;
+}
+.tileReadOnly01Enabled1 {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 20px;
+}
+.frameChild {
+  width: 1px;
+  position: relative;
+  border-right: 3px solid rgba(61, 61, 61, 0.5);
+  box-sizing: border-box;
+  height: 105px;
+}
+.tileReadOnly01Enabled2 {
+  flex: 0.92;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding: 0px 0px 0px 15px;
+  gap: 20px;
+}
+.unsuccessful {
+  width: 169px;
+  position: relative;
+  letter-spacing: 0.16px;
+  display: inline-block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+.tileReadOnly01EnabledGroup {
+  align-self: stretch;
+  border: 3px solid rgba(61, 61, 61, 0.5);
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 20px 30px;
+  gap: 20px;
+  color: #f4f4f4;
+}
+.performanceAnalytics {
+  position: relative;
+  letter-spacing: 0.32px;
+  color: white;
+}
+.performanceAnalyticsWrapper {
+  align-self: stretch;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+.lineDiv {
+  width: 888px;
+  position: relative;
+  border-top: 1px solid rgba(118, 118, 128, 0.12);
+  box-sizing: border-box;
+  height: 1px;
+}
+.frameContainer {
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 20px;
+}
+.pieChartShowing {
+  position: relative;
+  font-size: 10px;
+  letter-spacing: 0.32px;
+  color: #999;
+}
+.successfailureDistributionParent {
+  height: 32px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 5px;
+}
+.div15 {
+  position: relative;
+  font-weight: 300;
+}
+.div16 {
+  position: relative;
+  line-height: 40px;
+  text-transform: uppercase;
+  font-weight: 300;
+  font-family: 'IBM Plex Sans';
+}
+.value {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+}
+.div18 {
+  position: relative;
+  font-family: 'IBM Plex Sans';
+}
+.text1 {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+}
+.change {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 12px;
+}
+.gaugeValue {
+  margin: 0 !important;
+  position: absolute;
+  top: calc(50% - 29px);
+  left: calc(50% - 37px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  z-index: 2;
+}
+.chartFill {
+  width: 100%;
+  position: absolute;
+  margin: 0 !important;
+  height: 100%;
+  top: 0%;
+  right: 0%;
+  bottom: 0%;
+  left: 0%;
+  border-radius: 50%;
+  border: 12px solid #fff;
+  box-sizing: border-box;
+  z-index: 1;
+}
+.chartBackground {
+  width: 100%;
+  position: absolute;
+  margin: 0 !important;
+  height: 100%;
+  top: 0%;
+  right: 0%;
+  bottom: 0%;
+  left: 0%;
+  border-radius: 50%;
+  border: 12px solid #34c759;
+  box-sizing: border-box;
+  z-index: 0;
+}
+.gaugeItemCarbonChartsLib {
+  width: 180px;
+  background-color: #fff;
+  height: 180px;
+  overflow: hidden;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  position: relative;
+  text-align: right;
+  font-size: 32px;
+  font-family: 'JetBrains Mono';
+}
+.frameParent2 {
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0px;
+}
+.zoomBarChartSpacer {
+  width: 960px;
+  position: relative;
+  height: 40px;
+  display: none;
+}
+.info {
+  align-self: stretch;
+  flex: 1;
+  position: relative;
+  letter-spacing: 0.32px;
+  line-height: 16px;
+  font-weight: 600;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  transform: rotate(-90deg);
+}
+.yAxis1 {
+  width: 32px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding: 0px 16px 24px 0px;
+  box-sizing: border-box;
+}
+.yAxisTitle {
+  align-self: stretch;
+  display: none;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+.axisLabel {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-end;
+}
+.yAxis2 {
+  flex: 1;
+  background-color: rgba(255, 255, 255, 0);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: space-between;
+  padding: 0px 8px 24px 0px;
+  gap: 0px;
+}
+.div24 {
+  flex: 1;
+  position: relative;
+  letter-spacing: 0.32px;
+  line-height: 16px;
+  font-weight: 600;
+}
+.spacer1 {
+  width: 29px;
+  display: none;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding: 8px 0px 0px;
+  box-sizing: border-box;
+  text-align: center;
+  color: transparent;
+}
+.yAxisLabels {
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  text-align: right;
+  color: #6f6f6f;
+}
+.spacer2 {
+  align-self: stretch;
+  width: 0px;
+  position: relative;
+  opacity: 0;
+}
+.yAxis {
+  align-self: stretch;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+.spacer3 {
+  align-self: stretch;
+  width: 0px;
+  position: relative;
+  z-index: 11;
+}
+.point {
+  width: 16px;
+  position: relative;
+  height: 0px;
+}
+.barItemCarbonChartsLibra {
+  width: 16px;
+  background-color: #6929c4;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-end;
+  gap: 80px;
+}
+.barChart {
+  align-self: stretch;
+  width: 0px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  z-index: 10;
+}
+.barItemCarbonChartsLibra1 {
+  width: 16px;
+  background-color: #1192e8;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-end;
+  gap: 20px;
+}
+.barChart1 {
+  align-self: stretch;
+  width: 0px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  z-index: 9;
+}
+.barItemCarbonChartsLibra2 {
+  width: 16px;
+  background-color: #005d5d;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-end;
+  gap: 120px;
+}
+.barChart2 {
+  align-self: stretch;
+  width: 0px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  z-index: 8;
+}
+.barItemCarbonChartsLibra3 {
+  width: 16px;
+  background-color: #9f1853;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-end;
+  gap: 96px;
+}
+.barChart3 {
+  align-self: stretch;
+  width: 0px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  z-index: 7;
+}
+.barItemCarbonChartsLibra4 {
+  width: 16px;
+  background-color: #fa4d56;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-end;
+  gap: 64px;
+}
+.barChart4 {
+  align-self: stretch;
+  width: 0px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  z-index: 6;
+}
+.barItemCarbonChartsLibra5 {
+  width: 16px;
+  background-color: #007aff;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-end;
+  gap: 175px;
+}
+.barChart5 {
+  align-self: stretch;
+  width: 0px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  z-index: 5;
+}
+.barItemCarbonChartsLibra6 {
+  width: 16px;
+  background-color: #198038;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-end;
+  gap: 120px;
+}
+.barChart6 {
+  align-self: stretch;
+  width: 0px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  z-index: 4;
+}
+.barItemCarbonChartsLibra7 {
+  width: 16px;
+  background-color: #002d9c;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-end;
+  gap: 60px;
+}
+.barChart7 {
+  align-self: stretch;
+  width: 0px;
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  z-index: 3;
+}
+.barItemCarbonChartsLibra8 {
+  width: 16px;
+  background-color: #ee538b;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-end;
+  gap: 120px;
+}
+.barChart8 {
+  align-self: stretch;
+  width: 0px;
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  z-index: 2;
+}
+.barItemCarbonChartsLibra9 {
+  width: 16px;
+  background-color: #b28600;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-end;
+  gap: 80px;
+}
+.barChart9 {
+  align-self: stretch;
+  width: 0px;
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  z-index: 1;
+}
+.spacer4 {
+  align-self: stretch;
+  width: 0px;
+  position: relative;
+  z-index: 0;
+}
+.barChartGroup {
+  width: 100%;
+  margin: 0 !important;
+  position: absolute;
+  height: 100%;
+  top: 0px;
+  right: 0px;
+  bottom: 0px;
+  left: 0px;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 0px;
+  z-index: 1;
+}
+.leftGridLine {
+  width: 0px;
+  position: absolute;
+  margin: 0 !important;
+  height: 100%;
+  top: 0px;
+  bottom: 0px;
+  left: 0px;
+  max-height: 100%;
+  z-index: 3;
+}
+.bottomGridLine {
+  width: 100%;
+  position: absolute;
+  margin: 0 !important;
+  right: 0px;
+  bottom: 0px;
+  left: 0px;
+  max-width: 100%;
+  overflow: hidden;
+  height: 0px;
+  flex-shrink: 0;
+  z-index: 2;
+}
+.lineStartIcon {
+  align-self: stretch;
+  width: 0px;
+  position: relative;
+  max-height: 100%;
+}
+.doubleLineIcon {
+  align-self: stretch;
+  width: 0px;
+  position: relative;
+  max-height: 100%;
+  display: none;
+}
+.gridLine1 {
+  align-self: stretch;
+  flex: 1;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0px;
+}
+.gridLine8 {
+  align-self: stretch;
+  width: 81.7px;
+  display: none;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0px;
+}
+.denseLines {
+  align-self: stretch;
+  width: 18.4px;
+  display: none;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0px;
+}
+.verticalGridLines {
+  width: 100%;
+  margin: 0 !important;
+  position: absolute;
+  height: 100%;
+  top: 0px;
+  right: 0px;
+  bottom: 0px;
+  left: 0px;
+  background-color: rgba(255, 255, 255, 0);
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: flex-start;
+  z-index: 1;
+}
+.lineEndIcon21 {
+  align-self: stretch;
+  position: relative;
+  max-width: 100%;
+  overflow: hidden;
+  height: 0px;
+  flex-shrink: 0;
+}
+.doubleLineIcon21 {
+  width: 801px;
+  position: relative;
+  max-width: 100%;
+  overflow: hidden;
+  height: 0px;
+  flex-shrink: 0;
+  display: none;
+}
+.gridLine91 {
+  align-self: stretch;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0px;
+}
+.horizontalGridLines {
+  width: 100%;
+  margin: 0 !important;
+  position: absolute;
+  height: 100%;
+  top: 0px;
+  right: 0px;
+  bottom: 0px;
+  left: 0px;
+  background-color: rgba(255, 255, 255, 0);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  z-index: 0;
+}
+.chartBackground1 {
+  width: 100%;
+  margin: 0 !important;
+  position: absolute;
+  height: 100%;
+  top: 0px;
+  right: 0px;
+  bottom: 0px;
+  left: 0px;
+  display: none;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  z-index: 0;
+}
+.chart {
+  align-self: stretch;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  position: relative;
+  z-index: 2;
+}
+.spacer5 {
+  align-self: stretch;
+  width: 0px;
+  position: relative;
+}
+.axisLabel5 {
+  width: 0px;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: center;
+}
+.axisLabel12 {
+  width: 0px;
+  height: 16px;
+  display: none;
+}
+.xAxisTextLabels {
+  width: 627px;
+  background-color: rgba(255, 255, 255, 0);
+  display: none;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: space-between;
+  padding: 8px 0px 0px;
+  box-sizing: border-box;
+  gap: 0px;
+  z-index: 1;
+}
+.xAxis {
+  width: 899px;
+  display: none;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding: 8px 0px 0px;
+  box-sizing: border-box;
+  z-index: 0;
+  color: #161616;
+}
+.chartXAxis {
+  align-self: stretch;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  color: #6f6f6f;
+}
+.chartContent {
+  align-self: stretch;
+  flex: 1;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+.barChartContent {
+  align-self: stretch;
+  height: 205px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  text-align: center;
+  color: #161616;
+  font-family: 'IBM Plex Sans Condensed';
+}
+.frameParent3 {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 30px;
+}
+.frameParent1 {
+  align-self: stretch;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 40px;
+  font-size: 12px;
+}
+.tileReadOnly01Enabled5 {
+  align-self: stretch;
+  background-color: #262626;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding: 20px 20px 30px;
+  gap: 20px;
+  font-size: 14px;
+}
+.title {
+  position: relative;
+}
+.dataTableTableHeaderTi {
+  align-self: stretch;
+  background-color: #262626;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 20px 20px 0px;
+  gap: 2px;
+}
+.tileReadOnly01EnabledChild {
+  align-self: stretch;
+  max-width: 100%;
+  overflow: hidden;
+  height: 1px;
+  flex-shrink: 0;
+}
+.status {
+  position: relative;
+  letter-spacing: 0.32px;
+  text-transform: uppercase;
+  font-weight: 500;
+}
+.statusWrapper {
+  align-self: stretch;
+  width: 86px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+}
+.inputNodeWrapper {
+  width: 136px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+}
+.inputTextWrapper {
+  width: 139px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+}
+.outputNodeWrapper {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+}
+/* .frameParent4 {
+    align-self: stretch;
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: flex-start; 
+    gap: 20px;
+} */
+.tag01DefaultBlue01E2 {
+  border-radius: 99px;
+  border: 1px solid #34c759;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 4px 8px;
+}
+
+.imHannahYour {
+  align-self: stretch;
+  position: relative;
+  letter-spacing: 0.32px;
+  line-height: 15px;
+}
+.amEst {
+  align-self: stretch;
+  position: relative;
+  letter-spacing: 0.32px;
+}
+.frameParent7 {
+  flex: 1;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 10px;
+  color: #fff;
+}
+.frameParent6 {
+  align-self: stretch;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 40px;
+}
+.frameParent5 {
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 14px;
+  color: #34c759;
+}
+.tileReadOnly01Enabled6 {
+  /* align-self: stretch; */
+  width: 100%;
+  text-align: left;
+  background-color: #262626;
+  /* display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start; */
+  padding: 15px 20px 20px;
+  gap: 20px;
+  font-size: 10px;
+  color: #999;
+}
+.dataTableTableHeaderTiParent {
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  font-size: 14px;
+  color: #f4f4f4;
+}
+.title1 {
+  position: relative;
+  font-weight: 500;
+}
+.dataTableTableHeaderTi1 {
+  align-self: stretch;
+  background-color: #262626;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 20px;
+  font-size: 14px;
+  color: #f4f4f4;
+}
+.santorioSubagentParent {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 4px;
+}
+.tag01DefaultBlue01E5 {
+  border-radius: 99px;
+  border: 1px solid #fff;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  padding: 4px 8px;
+  gap: 3px;
+}
+.tag01DefaultBlue01E6 {
+  border-radius: 99px;
+  border: 1px solid #fff;
+  box-sizing: border-box;
+  height: 24px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  padding: 4px 8px;
+  gap: 5px;
+}
+
+.tag01DefaultBlue01EGroup {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 15px;
+  font-size: 10px;
+}
+.dataTableTableHeaderTi2 {
+  align-self: stretch;
+  background-color: #262626;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 20px 0px;
+  gap: 0px;
+}
+.tileReadOnly01EnabledItem {
+  align-self: stretch;
+  position: relative;
+  border-top: 1px solid rgba(118, 118, 128, 0.12);
+  box-sizing: border-box;
+  height: 1px;
+}
+
+.executions {
+  align-self: stretch;
+  position: relative;
+  letter-spacing: 0.32px;
+  text-transform: uppercase;
+  font-weight: 500;
+}
+.div25 {
+  align-self: stretch;
+  position: relative;
+  font-size: 36px;
+  line-height: 110%;
+  font-weight: 100;
+  font-family: 'JetBrains Mono';
+  color: #fff;
+}
+.executionsParent {
+  align-self: stretch;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 10px;
+}
+.frameParent13 {
+  align-self: stretch;
+  flex: 1;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 20px;
+}
+.tileReadOnly01Enabled7 {
+  align-self: stretch;
+  flex: 1;
+  background-color: #262626;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding: 15px 20px 20px;
+  gap: 20px;
+  font-size: 10px;
+  color: #999;
+}
+.dataTableTableHeaderTiContainer {
+  align-self: stretch;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+.ouraHealthTrendsSuccessRParent {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 4px;
+}
+.frameParent15 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 20px;
+}
+.gaugeItemCarbonChartsLib1 {
+  width: 180px;
+  background-color: #fff;
+  height: 180px;
+  overflow: hidden;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  position: relative;
+}
+.gaugeItemCarbonChartsLibWrapper {
+  align-self: stretch;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  text-align: right;
+  font-size: 32px;
+  font-family: 'JetBrains Mono';
+}
+.tileReadOnly01Enabled8 {
+  width: 350px;
+  background-color: #262626;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding: 20px 20px 30px;
+  box-sizing: border-box;
+  gap: 20px;
+}
+.frameParent12 {
+  align-self: stretch;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 6px;
+}
+.tileReadOnly01Enabled10 {
+  background-color: #262626;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding: 20px 20px 30px;
+  gap: 20px;
+}
+.dataTableTableHeaderTiGroup {
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 15px;
+}
+.tileReadOnly01EnabledParent {
+  flex: 1;
+  height: 1933px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 30px;
+  font-size: 12px;
+  color: #fff;
+}
+.frameParent {
+  align-self: stretch;
+  height: 1827px;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding: 0px 30px 0px 0px;
+  box-sizing: border-box;
+  gap: 32px;
+}
+.uiShellHeaderParent {
+  position: absolute;
+  top: 0px;
+  left: 0px;
+  width: 1312px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: center;
+}
+.screen {
+  width: 100%;
+  position: relative;
+  background-color: #161616;
+  height: 1872px;
+  overflow: hidden;
+  text-align: left;
+  font-size: 14px;
+  color: #f4f4f4;
+  font-family: 'IBM Plex Sans';
+}

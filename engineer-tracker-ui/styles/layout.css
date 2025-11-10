@@ -1,0 +1,17 @@
+.main-content {
+  transition: margin-left 0.3s ease;
+}
+
+.main-content-collapsed {
+  margin-left: 4rem;
+}
+
+@media (max-width: 768px) {
+  .main-content {
+    margin-left: 0;
+  }
+
+  .main-content-collapsed {
+    margin-left: 0;
+  }
+}
